@@ -89,7 +89,7 @@ Created a three-page interactive dashboard.
 
 
 ### Page 2 – Customer Deep Dive
-(https://github.com/AbhiiSinghRawat/Telecom_customer_churn_analysis/commit/f167b870f56af5e47f581d429c301563771299a0)
+(https://github.com/AbhiiSinghRawat/Telecom_customer_churn_analysis/commit/247c42a7adfd40e3eb54f1cf9273f9b2168c99d8)
 
 
 
