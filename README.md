@@ -94,7 +94,7 @@ Created a three-page interactive dashboard.
 
 
 ### Page 3 – Customer Risk Analysis
-![Customer Risk Analysis](images/page3_risk_analysis.png)
+(https://github.com/AbhiiSinghRawat/Telecom_customer_churn_analysis/commit/247c42a7adfd40e3eb54f1cf9273f9b2168c99d8)
 
 
 
